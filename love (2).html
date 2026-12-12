@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Question ❤️</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  background: linear-gradient(135deg, #ffd6e7, #fff0f5);
+  font-family: Arial, sans-serif;
+  display: flex; justify-content: center; align-items: center;
+  min-height: 100vh; margin: 0; text-align: center; padding: 20px;
+}
+.card {
+  background: white; padding: 35px 25px; border-radius: 25px;
+  width: 100%; max-width: 340px; box-shadow: 0 8px 25px #d98ba766;
+}
+h1 { color: #e84376; }
+p { color: #666; line-height: 1.5; }
+button {
+  padding: 13px 18px; border: none; border-radius: 25px;
+  font-size: 16px; margin: 8px 5px;
+}
+#yes { background: #ff4d88; color: white; cursor: pointer; }
+#no { background: #ddd; color: #777; cursor: not-allowed; }
+#result { color: #e84376; font-size: 20px; font-weight: bold; margin-top: 20px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Hey You! ❤️</h1>
+  <p>I have something special to ask you...</p>
+  <h2>Do you love me? 🥺💕</h2>
+  <button id="yes" onclick="showLove()">I love you too ❤️</button>
+  <button id="no" disabled>No 🙈</button>
+  <div id="result"></div>
+</div>
+<script>
+function showLove() {
+  document.getElementById("result").textContent =
+    "Yayyy! ❤️ I knew you had a special place for me! 🥰💕";
+}
+</script>
+</body>
+</html>
